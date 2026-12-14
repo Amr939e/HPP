@@ -8,7 +8,7 @@ into the plot_hair_strands function, and choose haircolour and skincolour from t
 Ongoing Improvements:
 1. Fixing breakdown of unit speed parameterization, and refining curve construction
 2. Removing rotation redudancies, and general refinements 
-3. I want to implement a Markov decision process that rewards the distance between hair strands at a given point,
+3. I want to implement a Markov decision process, likely soft every visit Monte carlo control, that rewards the distance between hair strands at a given point,
 likely dependent on a number of other factors, with positions as states and adjustments to the Darboux vector as actions
 
 **Author:** Amare McDonald  
