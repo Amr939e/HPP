@@ -1,4 +1,4 @@
-# Hair Project Phase 0: Parting Line
+# HPP
 
 A purely geometric hair model constructed using Python, that is conscious of a substantial range of human hair curvature, 
 utilizing differential geometry, probability theory and linear algebra to generate a large variety of hair types
